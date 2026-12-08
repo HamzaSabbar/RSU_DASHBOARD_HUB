@@ -32,3 +32,8 @@ data/imports/uploads/
 
 # Standalone local Postgres cluster used to run the app locally.
 .pgdata_local/
+
+# Local build and rendering artifacts
+/tmp/
+.claude/settings.local.json
+*.log
